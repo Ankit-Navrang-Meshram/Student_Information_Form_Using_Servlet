@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Education Details</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eef2f7;
+        }
+
+        .container {
+            width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h3 {
+            margin-top: 25px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+        }
+
+        .note {
+            font-size: 12px;
+            color: red;
+        }
+
+        input[type="submit"] {
+            margin-top: 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Education Details Form</h1>
+
+<form action="addEducation" method="post">
+
+<label>Registration Number</label>
+<input type="text" name="registrationNo" required>
+
+<h3>10th Details</h3>
+<label>School Name</label>
+<input type="text" name="tenthSchool" required>
+
+<label>Percentage</label>
+<input type="number" step="0.01" name="tenthPercentage" required>
+<p class="note">If CGPA, convert to percentage before entering.</p>
+
+<label>Start Year</label>
+<input type="number" name="tenthStartYear" required>
+
+<label>Passout Year</label>
+<input type="number" name="tenthPassYear" required>
+
+<h3>12th Details</h3>
+<label>School Name</label>
+<input type="text" name="twelfthSchool" required>
+
+<label>Percentage</label>
+<input type="number" step="0.01" name="twelfthPercentage" required>
+
+<label>Start Year</label>
+<input type="number" name="twelfthStartYear" required>
+
+<label>Passout Year</label>
+<input type="number" name="twelfthPassYear" required>
+
+<h3>Graduation Details</h3>
+<label>College / University</label>
+<input type="text" name="graduationCollege" required>
+
+<label>Percentage</label>
+<input type="number" step="0.01" name="graduationPercentage" required>
+
+<label>Start Year</label>
+<input type="number" name="graduationStartYear" required>
+
+<label>Passout Year</label>
+<input type="number" name="graduationPassYear" required>
+
+<label>Backlogs</label>
+<input type="number" name="graduationBacklogs" required>
+
+<h3>Post Graduation (Optional)</h3>
+<label>University Name</label>
+<input type="text" name="pgUniversity">
+
+<label>Percentage</label>
+<input type="number" step="0.01" name="pgPercentage">
+
+<label>Start Year</label>
+<input type="number" name="pgStartYear">
+
+<label>Passout Year</label>
+<input type="number" name="pgPassYear">
+
+<input type="submit" value="Submit Education Details">
+
+</form>
+</div>
+
+</body>
+</html>

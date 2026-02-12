@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+    <servlet>
+        <servlet-name>PersonalDetail</servlet-name>
+        <servlet-class>StudentServlet.PersonalDetail</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>PersonalDetail</servlet-name>
+        <url-pattern>/PersonalDetailRegistration</url-pattern>
+    </servlet-mapping>
+   	
+   	<servlet>
+	    <servlet-name>EducationDetailServlet</servlet-name>
+	    <servlet-class>StudentServlet.EducationDetailServlet</servlet-class>
+	</servlet>
+	
+	<servlet-mapping>
+	    <servlet-name>EducationDetailServlet</servlet-name>
+	    <url-pattern>/addEducation</url-pattern>
+	</servlet-mapping>
+   	
+   
+   
+</web-app>
